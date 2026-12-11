@@ -1,0 +1,24 @@
+/* Center the game container */
+#container {
+    position: relative;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 10px;
+    width: 1000px;
+}
+
+#container .konvajs-content {
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Center the island count */
+#island-count {
+    width: 1000px;
+    margin-left: auto;
+    margin-right: auto;
+    font-size: large;
+    text-align: center;
+}
+
