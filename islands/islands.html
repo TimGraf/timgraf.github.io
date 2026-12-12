@@ -7,6 +7,45 @@
     <script src="./lib/konva.min.js"></script>
 </head>
 <body>
+    <div id-"rules">
+      <h2>Number of Islands</h2>
+      <p>
+        In the classic <strong>Number of Islands</strong> coding problem (such as LeetCode 200),
+        the rules define how land masses are grouped and counted on a 2D grid.
+      </p>
+    
+      <h2>Core Rules</h2>
+      <ul>
+        <li>
+          <strong>Grid representation.</strong>
+          You are given an <em>m × n</em> 2D grid where <code>'1'</code> (or <code>'L'</code>)
+          represents land and <code>'0'</code> (or <code>'W'</code>) represents water.
+        </li>
+        <li>
+          <strong>4-directional connectivity.</strong>
+          Land cells connect only horizontally or vertically (up, down, left, right).
+        </li>
+        <li>
+          <strong>No diagonals.</strong>
+          Cells touching only at the corners (diagonally) are not connected and count as separate islands.
+          <span class="note">
+            Note: Some variations, like those on GeeksforGeeks, allow 8-directional diagonal connections,
+            so always check the specific prompt.
+          </span>
+        </li>
+        <li>
+          <strong>Water boundaries.</strong>
+          All four outer edges of the grid are assumed to be surrounded by water.
+          Any land touching the edge of the map is completely enclosed.
+        </li>
+        <li>
+          <strong>Single cell islands.</strong>
+          A lone <code>'1'</code> completely surrounded by <code>'0'</code>s (or grid boundaries)
+          counts as one island.
+        </li>
+      </ul>
+    </div>
+    <br>
     <div id="container"></div>
     <div id="island-count"></div>
     <script type='text/javascript' src='./js/islands.js'></script>
